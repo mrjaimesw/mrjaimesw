@@ -24,7 +24,7 @@
   <p align="center" style="margin: 22px 0 10px 0;">
     <a href="https://skillicons.dev" style="text-decoration: none;">
       <img
-        src="https://skillicons.dev/icons?i=java,js,html,css,linux,arch,bash,powershell,maven,git,vscode,netlify&theme=dark"
+        src="https://skillicons.dev/icons?i=c,cpp,java,js,html,css,linux,arch,mint,debian,discord,bots,bash,powershell,maven,git,vscode,netlify&theme=dark&perline=9"
         alt="Tech stack icons"
         style="border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);"
       />
