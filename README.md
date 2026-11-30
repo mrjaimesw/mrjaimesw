@@ -1,6 +1,7 @@
 <div align="center">
 
-# <span style="color: #8A2BE2;">MrJaimes</span>
+<img src="./banner.png" width="100%" alt="Banner" />
+
 **Independent Software Developer • Technical Modder • Explorer**
 
 <img src="https://raw.githubusercontent.com/ashutosh00710/ashutosh00710/master/assets/pixel-art-skyline.gif" width="100%" alt="Pixel art skyline" />
