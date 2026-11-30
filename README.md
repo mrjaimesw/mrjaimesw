@@ -60,11 +60,3 @@ Soy un desarrollador autodidacta apasionado por explorar el funcionamiento inter
 
 ---
 
-<div align="center">
-
-<br/>
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=ariesito&color=8a2be2&style=flat-square&label=PERFIL+VISTO" />
-
-</div>
