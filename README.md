@@ -21,15 +21,52 @@
     Soy un desarrollador autodidacta apasionado por explorar el funcionamiento interno de los sistemas. Me especializo en el desarrollo técnico y la creación de soluciones personalizadas dentro de entornos de software independiente.
   </div>
 
-  <p align="center" style="margin: 22px 0 10px 0;">
+  <!-- Stack ordenado y separado por grupos -->
+  <div style="margin: 22px 0 12px 0; padding: 16px; background: rgba(18, 18, 26, 0.7); border: 1px solid rgba(157, 78, 221, 0.25); border-radius: 12px; box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35);">
+    <div style="font-size: 0.78em; text-transform: uppercase; letter-spacing: 1px; color: #b16cff; margin-bottom: 8px; font-weight: 600;">
+      Lenguajes &amp; Web
+    </div>
     <a href="https://skillicons.dev" style="text-decoration: none;">
       <img
-        src="https://skillicons.dev/icons?i=c,cpp,java,js,html,css,linux,arch,mint,debian,discord,bots,bash,powershell,maven,git,vscode,netlify&theme=dark&perline=9"
-        alt="Tech stack icons"
-        style="border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);"
+        src="https://skillicons.dev/icons?i=c,cpp,java,py,js,html,css&theme=dark"
+        alt="Lenguajes y Web"
+        style="border-radius: 8px; margin-bottom: 14px;"
       />
     </a>
-  </p>
+
+    <div style="font-size: 0.78em; text-transform: uppercase; letter-spacing: 1px; color: #b16cff; margin-bottom: 8px; font-weight: 600;">
+      Build, Herramientas &amp; Cloud
+    </div>
+    <a href="https://skillicons.dev" style="text-decoration: none;">
+      <img
+        src="https://skillicons.dev/icons?i=cmake,maven,gradle,git,vscode,firebase,netlify&theme=dark"
+        alt="Build, Herramientas y Cloud"
+        style="border-radius: 8px; margin-bottom: 14px;"
+      />
+    </a>
+
+    <div style="font-size: 0.78em; text-transform: uppercase; letter-spacing: 1px; color: #b16cff; margin-bottom: 8px; font-weight: 600;">
+      Repositorios &amp; CI/CD
+    </div>
+    <a href="https://skillicons.dev" style="text-decoration: none;">
+      <img
+        src="https://skillicons.dev/icons?i=github,gitlab,githubactions&theme=dark"
+        alt="Repositorios y CI/CD"
+        style="border-radius: 8px; margin-bottom: 14px;"
+      />
+    </a>
+
+    <div style="font-size: 0.78em; text-transform: uppercase; letter-spacing: 1px; color: #b16cff; margin-bottom: 8px; font-weight: 600;">
+      Sistemas, Shells &amp; Discord
+    </div>
+    <a href="https://skillicons.dev" style="text-decoration: none;">
+      <img
+        src="https://skillicons.dev/icons?i=linux,arch,mint,debian,bash,powershell,discord,bots&theme=dark"
+        alt="Sistemas, Shells y Discord"
+        style="border-radius: 8px;"
+      />
+    </a>
+  </div>
 
 </div>
 
